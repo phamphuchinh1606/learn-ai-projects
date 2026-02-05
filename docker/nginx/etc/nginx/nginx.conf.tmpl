@@ -1,0 +1,86 @@
+user  nginx;
+worker_processes      {{ var "NGINX_WORKER_PROCESSES" | default "auto" }};
+{{ if var "NGINX_WORKER_RLIMIT_NOFILE" }}
+worker_rlimit_nofile  {{ var "NGINX_WORKER_RLIMIT_NOFILE" }};
+{{ end }}
+
+error_log  /var/log/nginx/error.log warn;
+pid        /var/run/nginx.pid;
+
+events {
+    worker_connections  {{ var "NGINX_WORKER_CONNECTIONS" | default "1024" }};
+    multi_accept        on;
+    use                 epoll;
+}
+
+http {
+    include       /etc/nginx/mime.types;
+    default_type  application/octet-stream;
+
+    log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
+                      '$status $body_bytes_sent "$http_referer" '
+                      '"$http_user_agent" "$http_x_forwarded_for"';
+
+    log_format  json  escape=json  '{'
+                                   '"time":"$time_iso8601",'
+                                   '"remote_addr":"$remote_addr",'
+                                   '"request":"$request",'
+                                   '"request_method":"$request_method",'
+                                   '"request_length":"$request_length",'
+                                   '"request_uri":"$request_uri",'
+                                   '"uri":"$uri",'
+                                   '"query_string":"$query_string",'
+                                   '"status":"$status",'
+                                   '"bytes_sent":"$bytes_sent",'
+                                   '"body_bytes_sent":"$body_bytes_sent",'
+                                   '"referer":"$http_referer",'
+                                   '"user_agent":"$http_user_agent",'
+                                   '"x_forwarded_for":"$http_x_forwarded_for",'
+                                   '"x_forwarded_proto": "$http_x_forwarded_proto",'
+                                   '"request_time":"$request_time",'
+                                   '"upstream_response_time":"$upstream_response_time"'
+                                   '}';
+
+    access_log  /var/log/nginx/access.log  main;
+
+    sendfile       on;
+    tcp_nopush     on;
+    tcp_nodelay    on;
+
+    server_tokens  off;
+    etag           off;
+
+    send_timeout        {{ var "NGINX_SEND_TIMEOUT" | default "65" }};
+    keepalive_timeout   {{ var "NGINX_KEEPALIVE_TIMEOUT" | default "75" }};
+    keepalive_requests  100;
+    reset_timedout_connection  on;
+
+    client_max_body_size    {{ var "NGINX_CLIENT_MAX_BODY_SIZE" | default `10m` }};
+    client_body_buffer_size {{ var "NGINX_CLIENT_BODY_BUFFER_SIZE" | default `256k` }};
+
+    gzip             on;
+    gzip_static      on;
+    gzip_comp_level  1;
+    gzip_min_length  1024;
+    gzip_types       text/plain
+                     text/css
+                     application/json
+                     application/javascript
+                     application/x-javascript
+                     text/javascript
+                     text/xml
+                     application/rss+xml
+                     application/vnd.ms-fontobject
+                     image/svg+xml
+                     application/font-sfnt;
+    gzip_vary        on;
+    gzip_proxied     any;
+    gzip_disable     "MSIE [1-6]\.";
+
+    {{ if var "NGINX_SET_REAL_IP_FROM" }}
+    set_real_ip_from  {{ var "NGINX_SET_REAL_IP_FROM" }};
+    real_ip_header    {{ var "NGINX_REAL_IP_HEADER" | default "X-Forwarded-For" }};
+    {{ end }}
+
+    include /etc/nginx/conf.d/*.conf;
+}

@@ -1,0 +1,443 @@
+{
+    "personalInfo": {
+        "name": "Phạm Phú Chinh",
+        "role": "Team Lead / Senior Developer (Full stack) PHP, ReactJS, VueJS",
+        "avatar": "/profile_avatar.png",
+        "birthYear": "16/06/1990",
+        "phone": "0358299661",
+        "email": "phamphuchinh1606@gmail.com",
+        "location": "Tân Chánh Hiệp 35, Trung Mỹ Tây, HCM",
+        "quote": "Kỹ sư phần mềm cấp cao và Trưởng nhóm với hơn 12 năm kinh nghiệm xây dựng hệ thống doanh nghiệp quy mô lớn và tích hợp giải pháp AI."
+    },
+    "professionalSummary": {
+        "experienceYears": 12,
+        "description": "Senior Software Engineer and Team Lead with 12+ years of experience in building scalable enterprise systems and web applications. Expert in PHP (Laravel), with strong proficiency in modern frontend frameworks (ReactJS, NextJS, VueJS). Proven track record in leading development teams, designing system architecture, and recently, integrating AI solutions (LLMs) to enhance product functionality and development productivity. Seeking a challenging leadership role to deliver high-quality software solutions.",
+        "highlights": [
+            {
+                "icon": "Users",
+                "title": "Team Leadership",
+                "subtitle": "Led cross-functional teams of 4-6 developers",
+                "color": "#38bdf8",
+                "bgColor": "rgba(56, 189, 248, 0.1)"
+            },
+            {
+                "icon": "Code2",
+                "title": "Senior Full Stack Developer",
+                "subtitle": "Experienced in Laravel, ReactJS, VueJS, NextJS",
+                "color": "#a855f7",
+                "bgColor": "rgba(168, 85, 247, 0.1)"
+            },
+            {
+                "icon": "Sparkles",
+                "title": "AI Integration",
+                "subtitle": "Đang nỗ lực học hỏi, nghiên cứu",
+                "color": "#22c55e",
+                "bgColor": "rgba(34, 197, 94, 0.1)"
+            }
+        ]
+    },
+    "coreCompetencies": [
+        {
+            "title": "Team Leadership & Management",
+            "description": "Led cross-functional teams of 4-6 developers, mentoring junior developers and fostering collaborative environment",
+            "icon": "👥",
+            "color": "#38bdf8",
+            "level": "Expert"
+        },
+        {
+            "title": "System Architecture & Design",
+            "description": "Designed scalable architectures for enterprise applications, ensuring maintainability and performance",
+            "icon": "🏗️",
+            "color": "#a855f7",
+            "level": "Expert"
+        },
+        {
+            "title": "AI Integration & Automation",
+            "description": "Leveraged AI tools (Claude, Copilot, Cursor) to accelerate development and improve code quality",
+            "icon": "🤖",
+            "color": "#22c55e",
+            "level": "Advanced"
+        },
+        {
+            "title": "Performance Optimization",
+            "description": "Optimized database queries and system architecture to reduce response time and increase stability",
+            "icon": "⚡",
+            "color": "#f59e0b",
+            "level": "Expert"
+        },
+        {
+            "title": "Technical Documentation",
+            "description": "Created comprehensive API specifications, database designs, and system documentation",
+            "icon": "📝",
+            "color": "#ec4899",
+            "level": "Advanced"
+        }
+    ],
+    "skills": {
+        "frameworks": {
+            "title": "Frameworks",
+            "icon": "🎯",
+            "color": "#3b82f6",
+            "items": [
+                "Laravel",
+                "ReactJS",
+                "VueJS",
+                "NextJS",
+                "Flask (Python)",
+                "NodeJS"
+            ]
+        },
+        "languages": {
+            "title": "Languages",
+            "icon": "💻",
+            "color": "#a855f7",
+            "items": [
+                "PHP",
+                "JavaScript",
+                "Python",
+                "TypeScript",
+                "HTML",
+                "CSS",
+                "Google Apps Script"
+            ]
+        },
+        "database": {
+            "title": "Database",
+            "icon": "🗄️",
+            "color": "#22c55e",
+            "items": [
+                "MySQL",
+                "SQL Server",
+                "Redis",
+                "Vector DB"
+            ]
+        },
+        "infrastructure": {
+            "title": "Infrastructure",
+            "icon": "☁️",
+            "color": "#f59e0b",
+            "items": [
+                "Docker",
+                "AWS Lambda",
+                "AWS ECS",
+                "AWS SES",
+                "CI/CD",
+                "Git Actions"
+            ]
+        },
+        "aiTools": {
+            "title": "AI & Tools",
+            "icon": "🤖",
+            "color": "#ec4899",
+            "items": [
+                "Claude AI",
+                "Dify",
+                "Antigravity",
+                "GitHub Copilot",
+                "Cursor",
+                "System Design"
+            ]
+        }
+    },
+    "projects": [
+        {
+            "id": 1,
+            "title": "Kaname",
+            "subtitle": "AI Summary System",
+            "role": "Team Lead / Developer",
+            "period": "09/2025 - Present",
+            "url": "https://service.aainc.co.jp/kaname-ax",
+            "description": "Developing an AI-powered summary system that leverages Claude AI through Dify platform. Participating in both frontend and backend development to create intelligent content analysis and summarization features.",
+            "tags": [
+                "ReactJS",
+                "Python",
+                "Golang",
+                "Dify",
+                "Claude AI"
+            ],
+            "icon": "Sparkles",
+            "image": "projects/kaname.svg",
+            "iconColor": "#a855f7",
+            "bgColor": "rgba(168, 85, 247, 0.1)"
+        },
+        {
+            "id": 2,
+            "title": "Letro",
+            "subtitle": "Advertiser Area Platform",
+            "role": "Team Lead / Senior Developer",
+            "period": "2021 - Present",
+            "url": "https://letro.jp/",
+            "description": "UGC marketing platform and social media data analysis system. Led team development and architecture design for scalable social media integration and analytics features.",
+            "tags": [
+                "Laravel",
+                "VueJS",
+                "MySQL",
+                "AWS Lambda",
+                "AWS",
+                "Docker",
+                "GitHub Copilot"
+            ],
+            "icon": "Globe",
+            "image": "projects/letro.svg",
+            "iconColor": "#38bdf8",
+            "bgColor": "rgba(56, 189, 248, 0.1)"
+        },
+        {
+            "id": 3,
+            "title": "Monipla",
+            "subtitle": "モニター・レビューサイト (Monitor & Review Platform)",
+            "role": "Team Lead / Senior Developer",
+            "period": "2018 - Present",
+            "url": "https://monipla.jp/",
+            "description": "Japan's largest monitor and review site with over 300 free monitor and sample information. Large-scale marketing campaign management system with Salesforce integration.",
+            "tags": [
+                "PHP",
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Ajax",
+                "jQuery",
+                "Salesforce",
+                "AWS Lambda"
+            ],
+            "icon": "Megaphone",
+            "image": "projects/monipla.gif",
+            "iconColor": "#f59e0b",
+            "bgColor": "rgba(245, 158, 11, 0.1)"
+        },
+        {
+            "id": 4,
+            "title": "Defigen",
+            "subtitle": "DeFi Swap Platform",
+            "role": "Developer",
+            "period": "2024 - 2025",
+            "url": "https://defigen.io/swap",
+            "description": "DeFi platform with cryptocurrency swap functionality backed by Dracore Labs. Developed modern web interface using Next.js and React with responsive design and seamless user experience.",
+            "tags": [
+                "Next.js",
+                "ReactJS",
+                "Node.js",
+                "Tailwind CSS"
+            ],
+            "icon": "Coins",
+            "image": "projects/defigen.svg",
+            "iconColor": "#22c55e",
+            "bgColor": "rgba(34, 197, 94, 0.1)"
+        },
+        {
+            "id": 5,
+            "title": "Real Vest",
+            "subtitle": "ホーチミン安心日系不動産 (Ho Chi Minh Real Estate)",
+            "role": "Developer",
+            "period": "2021 - 2022",
+            "url": "https://realvest-vn.com/",
+            "description": "Vietnam Ho Chi Minh real estate rental company with free rental brokerage fees. Japanese concierge guides from property viewing to post-move-in support. Developed property listing features and search functionality.",
+            "tags": [
+                "Laravel",
+                "HTML",
+                "CSS",
+                "Blade"
+            ],
+            "icon": "Building2",
+            "image": "projects/real_vest.png",
+            "iconColor": "#ec4899",
+            "bgColor": "rgba(236, 72, 153, 0.1)"
+        }
+    ],
+    "experience": [
+        {
+            "year": "10/2018 - PRESENT",
+            "role": "Team Lead / Senior Developer",
+            "company": "Allied Architects (ATC)",
+            "location": "Tokyo, Japan (Remote)",
+            "description": "Worked on social-related features that aggregate user-generated reviews and feedback, then summarize and display insights on customer landing pages. Applied AI technologies to generate summaries, provide trend analysis, and product recommendations. Involved in multiple projects including new system development and system maintenance.",
+            "highlights": [
+                {
+                    "icon": "🎯",
+                    "text": "Led development team of 4-6 members",
+                    "type": "leadership"
+                },
+                {
+                    "icon": "🏗️",
+                    "text": "Designed source code architecture & selected technologies",
+                    "type": "architecture"
+                },
+                {
+                    "icon": "🤖",
+                    "text": "Leveraged AI tools (Cursor, Copilot) for development",
+                    "type": "ai"
+                },
+                {
+                    "icon": "⚡",
+                    "text": "Optimized database performance & reduced response time",
+                    "type": "performance"
+                }
+            ],
+            "responsibilities": [
+                "Designed overall source code structure and selected appropriate technologies for team development",
+                "Used AI tools (Cursor, Copilot) to support development and bug investigation",
+                "Led a development team of 4-6 members, responsible for task allocation, progress tracking, and code reviews",
+                "Wrote technical design documents, including API specifications and database designs, following structured development processes",
+                "Improved system performance by optimizing database queries, reducing response time and increasing system stability",
+                "Addressed issues related to concurrent access and data consistency during system operation",
+                "Mentored junior developers, providing technical support and guidance on learning and professional growth"
+            ],
+            "projects": [
+                {
+                    "name": "Monipla",
+                    "desc": "Large-scale marketing campaign management system"
+                },
+                {
+                    "name": "Letro & Letro Connect",
+                    "desc": "UGC marketing platform and social media data analysis"
+                },
+                {
+                    "name": "Instagram Crawler",
+                    "desc": "Instagram data collection system"
+                },
+                {
+                    "name": "Kaname (AI Summary System)",
+                    "desc": "AI-powered intelligent summary system"
+                }
+            ],
+            "technologies": [
+                "Laravel",
+                "ReactJS",
+                "VueJS",
+                "Python",
+                "Golang",
+                "MySQL",
+                "AWS Lambda",
+                "AWS",
+                "Docker",
+                "Cursor",
+                "GitHub Copilot"
+            ]
+        },
+        {
+            "year": "03/2015 - 09/2018",
+            "role": "Senior Developer / Team Lead",
+            "company": "Delivery Viet Nam",
+            "location": "Ho Chi Minh City, Vietnam",
+            "description": "Developed an inventory management system for managing warehouse operations and tracking product import/export statistics over time (daily, monthly, yearly). Included sales forecasting features to help businesses control inventory levels and prevent overstock situations. Also developed education system platform.",
+            "highlights": [
+                {
+                    "icon": "📦",
+                    "text": "Enterprise-scale inventory management system",
+                    "type": "system"
+                },
+                {
+                    "icon": "📚",
+                    "text": "Online education platform",
+                    "type": "platform"
+                },
+                {
+                    "icon": "👥",
+                    "text": "Team Lead for major projects",
+                    "type": "leadership"
+                },
+                {
+                    "icon": "🔄",
+                    "text": "Legacy system modernization",
+                    "type": "integration"
+                }
+            ],
+            "responsibilities": [
+                "Took over existing projects, analyzed business logic and legacy source code, and continued developing new features",
+                "Collected business requirements from Japanese stakeholders, performed analysis and system design, and distributed tasks to team members",
+                "Implemented RESTful APIs and integrated third-party services",
+                "Developed several core and critical features within the systems to ensure stability and business continuity",
+                "Managed warehouse tracking with daily, monthly, and yearly statistics",
+                "Built sales forecasting functionality to prevent overstock situations"
+            ],
+            "projects": [
+                {
+                    "name": "YMZ (Inventory Management System)",
+                    "desc": "Warehouse management system with product tracking and sales forecasting"
+                },
+                {
+                    "name": "JNA (Education System)",
+                    "desc": "Online education platform"
+                }
+            ],
+            "technologies": [
+                "Java Spring",
+                "Java Core",
+                "C#",
+                "HTML",
+                "JavaScript",
+                "SCSS",
+                "Bootstrap",
+                "Oracle SQL",
+                "RESTful API"
+            ]
+        },
+        {
+            "year": "11/2012 - 03/2015",
+            "role": "Developer",
+            "company": "Long Van Solution",
+            "location": "Ho Chi Minh City, Vietnam",
+            "description": "Developed an ERP system covering inventory management, order processing, customer management, logistics, accounting, human resources, statistics, and monthly reporting. The system helps businesses manage their CMS operations in a simple and efficient manner.",
+            "highlights": [
+                {
+                    "icon": "💼",
+                    "text": "Comprehensive ERP system development",
+                    "type": "system"
+                },
+                {
+                    "icon": "📈",
+                    "text": "Strong technical foundation building",
+                    "type": "foundation"
+                },
+                {
+                    "icon": "🗄️",
+                    "text": "Database design & consolidation",
+                    "type": "database"
+                }
+            ],
+            "responsibilities": [
+                "Participated in database design and consolidation of overall business requirements",
+                "Implemented several core screens and critical functionalities",
+                "Researched technical solutions and provided support to team members during development",
+                "Worked on multiple ERP modules including inventory, order processing, customer management, logistics, accounting, and HR"
+            ],
+            "projects": [
+                {
+                    "name": "ERP System",
+                    "desc": "Comprehensive enterprise resource planning system covering all business operations"
+                }
+            ],
+            "technologies": [
+                "Java Spring",
+                "JavaScript",
+                "CSS",
+                "Bootstrap",
+                "Oracle Database"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Bachelor of Science",
+            "major": "Information Technology",
+            "university": "The University of Sciences, HCM City",
+            "location": "Ho Chi Minh City, Vietnam",
+            "period": "September 2008 - October 2014",
+            "icon": "🎓",
+            "highlights": [
+                {
+                    "text": "Information Technology",
+                    "icon": "💻"
+                },
+                {
+                    "text": "Software Engineering",
+                    "icon": "⚙️"
+                },
+                {
+                    "text": "Database Systems",
+                    "icon": "🗄️"
+                }
+            ]
+        }
+    ]
+}

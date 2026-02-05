@@ -1,0 +1,443 @@
+{
+    "personalInfo": {
+        "name": "Phạm Phú Chinh",
+        "role": "Trưởng Nhóm / Lập Trình Viên Cao Cấp (Full stack) PHP, ReactJS, VueJS",
+        "avatar": "/profile_avatar.png",
+        "birthYear": "16/06/1990",
+        "phone": "0358299661",
+        "email": "phamphuchinh1606@gmail.com",
+        "location": "Tân Chánh Hiệp 35, Trung Mỹ Tây, HCM",
+        "quote": "Kỹ sư phần mềm cấp cao và Trưởng nhóm với hơn 12 năm kinh nghiệm xây dựng hệ thống doanh nghiệp quy mô lớn và tích hợp giải pháp AI."
+    },
+    "professionalSummary": {
+        "experienceYears": 12,
+        "description": "Kỹ sư phần mềm cao cấp và Trưởng nhóm với hơn 12 năm kinh nghiệm xây dựng các hệ thống doanh nghiệp quy mô lớn và ứng dụng web. Chuyên gia về PHP (Laravel), thành thạo các frontend framework hiện đại (ReactJS, NextJS, VueJS). Có kinh nghiệm dẫn dắt đội ngũ phát triển, thiết kế kiến trúc hệ thống và gần đây là tích hợp các giải pháp AI (LLMs) để nâng cao tính năng sản phẩm và hiệu suất phát triển. Đang tìm kiếm vai trò lãnh đạo đầy thử thách để cung cấp các giải pháp phần mềm chất lượng cao.",
+        "highlights": [
+            {
+                "icon": "Users",
+                "title": "Lãnh Đạo Nhóm",
+                "subtitle": "Dẫn dắt các nhóm đa chức năng 4-6 thành viên",
+                "color": "#38bdf8",
+                "bgColor": "rgba(56, 189, 248, 0.1)"
+            },
+            {
+                "icon": "Code2",
+                "title": "Lập Trình Viên Full Stack",
+                "subtitle": "Thành thạo Laravel, ReactJS, VueJS, NextJS",
+                "color": "#a855f7",
+                "bgColor": "rgba(168, 85, 247, 0.1)"
+            },
+            {
+                "icon": "Sparkles",
+                "title": "Tích Hợp AI",
+                "subtitle": "Đang nỗ lực học hỏi, nghiên cứu",
+                "color": "#22c55e",
+                "bgColor": "rgba(34, 197, 94, 0.1)"
+            }
+        ]
+    },
+    "coreCompetencies": [
+        {
+            "title": "Lãnh Đạo & Quản Lý Nhóm",
+            "description": "Dẫn dắt các nhóm đa chức năng 4-6 lập trình viên, hướng dẫn nhân viên mới và xây dựng môi trường làm việc cộng tác",
+            "icon": "👥",
+            "color": "#38bdf8",
+            "level": "Expert"
+        },
+        {
+            "title": "Thiết Kế & Kiến Trúc Hệ Thống",
+            "description": "Thiết kế kiến trúc mở rộng cho các ứng dụng doanh nghiệp, đảm bảo khả năng bảo trì và hiệu suất",
+            "icon": "🏗️",
+            "color": "#a855f7",
+            "level": "Expert"
+        },
+        {
+            "title": "Tích Hợp & Tự Động Hóa AI",
+            "description": "Tận dụng các công cụ AI (Claude, Copilot, Cursor) để tăng tốc phát triển và cải thiện chất lượng mã nguồn",
+            "icon": "🤖",
+            "color": "#22c55e",
+            "level": "Advanced"
+        },
+        {
+            "title": "Tối Ưu Hóa Hiệu Suất",
+            "description": "Tối ưu hóa truy vấn cơ sở dữ liệu và kiến trúc hệ thống để giảm thời gian phản hồi và tăng tính ổn định",
+            "icon": "⚡",
+            "color": "#f59e0b",
+            "level": "Expert"
+        },
+        {
+            "title": "Tài Liệu Kỹ Thuật",
+            "description": "Tạo tài liệu kỹ thuật toàn diện, thiết kế API và cơ sở dữ liệu",
+            "icon": "📝",
+            "color": "#ec4899",
+            "level": "Advanced"
+        }
+    ],
+    "skills": {
+        "frameworks": {
+            "title": "Frameworks",
+            "icon": "🎯",
+            "color": "#3b82f6",
+            "items": [
+                "Laravel",
+                "ReactJS",
+                "VueJS",
+                "NextJS",
+                "Flask (Python)",
+                "NodeJS"
+            ]
+        },
+        "languages": {
+            "title": "Ngôn Ngữ",
+            "icon": "💻",
+            "color": "#a855f7",
+            "items": [
+                "PHP",
+                "JavaScript",
+                "Python",
+                "TypeScript",
+                "HTML",
+                "CSS",
+                "Google Apps Script"
+            ]
+        },
+        "database": {
+            "title": "Cơ Sở Dữ Liệu",
+            "icon": "🗄️",
+            "color": "#22c55e",
+            "items": [
+                "MySQL",
+                "SQL Server",
+                "Redis",
+                "Vector DB"
+            ]
+        },
+        "infrastructure": {
+            "title": "Hạ Tầng",
+            "icon": "☁️",
+            "color": "#f59e0b",
+            "items": [
+                "Docker",
+                "AWS Lambda",
+                "AWS ECS",
+                "AWS SES",
+                "CI/CD",
+                "Git Actions"
+            ]
+        },
+        "aiTools": {
+            "title": "AI & Công Cụ",
+            "icon": "🤖",
+            "color": "#ec4899",
+            "items": [
+                "Claude AI",
+                "Dify",
+                "Antigravity",
+                "GitHub Copilot",
+                "Cursor",
+                "System Design"
+            ]
+        }
+    },
+    "projects": [
+        {
+            "id": 1,
+            "title": "Kaname",
+            "subtitle": "Hệ Thống Tóm Tắt AI",
+            "role": "Trưởng Nhóm / Lập Trình Viên",
+            "period": "09/2025 - Hiện tại",
+            "url": "https://service.aainc.co.jp/kaname-ax",
+            "description": "Phát triển hệ thống tóm tắt thông minh bằng AI sử dụng Claude AI thông qua nền tảng Dify. Tham gia phát triển cả frontend và backend để tạo ra các tính năng phân tích và tóm tắt nội dung thông minh.",
+            "tags": [
+                "ReactJS",
+                "Python",
+                "Golang",
+                "Dify",
+                "Claude AI"
+            ],
+            "icon": "Sparkles",
+            "image": "projects/kaname.svg",
+            "iconColor": "#a855f7",
+            "bgColor": "rgba(168, 85, 247, 0.1)"
+        },
+        {
+            "id": 2,
+            "title": "Letro",
+            "subtitle": "Nền Tảng Khu Vực Nhà Quảng Cáo",
+            "role": "Trưởng Nhóm / Lập Trình Viên Cao Cấp",
+            "period": "2021 - Hiện tại",
+            "url": "https://letro.jp/",
+            "description": "Nền tảng tiếp thị UGC và hệ thống phân tích dữ liệu mạng xã hội. Dẫn dắt đội ngũ phát triển và thiết kế kiến trúc cho các tính năng tích hợp mạng xã hội và phân tích có khả năng mở rộng.",
+            "tags": [
+                "Laravel",
+                "VueJS",
+                "MySQL",
+                "AWS Lambda",
+                "AWS",
+                "Docker",
+                "GitHub Copilot"
+            ],
+            "icon": "Globe",
+            "image": "projects/letro.svg",
+            "iconColor": "#38bdf8",
+            "bgColor": "rgba(56, 189, 248, 0.1)"
+        },
+        {
+            "id": 3,
+            "title": "Monipla",
+            "subtitle": "Nền Tảng Giám Sát & Đánh Giá",
+            "role": "Trưởng Nhóm / Lập Trình Viên Cao Cấp",
+            "period": "2018 - Hiện tại",
+            "url": "https://monipla.jp/",
+            "description": "Trang web giám sát và đánh giá lớn nhất Nhật Bản với hơn 300 thông tin giám sát và mẫu thử miễn phí. Hệ thống quản lý chiến dịch tiếp thị quy mô lớn tích hợp với Salesforce.",
+            "tags": [
+                "PHP",
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Ajax",
+                "jQuery",
+                "Salesforce",
+                "AWS Lambda"
+            ],
+            "icon": "Megaphone",
+            "image": "projects/monipla.gif",
+            "iconColor": "#f59e0b",
+            "bgColor": "rgba(245, 158, 11, 0.1)"
+        },
+        {
+            "id": 4,
+            "title": "Defigen",
+            "subtitle": "Nền Tảng Hoán Đổi DeFi",
+            "role": "Lập Trình Viên",
+            "period": "2024 - 2025",
+            "url": "https://defigen.io/swap",
+            "description": "Nền tảng DeFi với tính năng hoán đổi tiền điện tử được hỗ trợ bởi Dracore Labs. Phát triển giao diện web hiện đại sử dụng Next.js và React với thiết kế đáp ứng và trải nghiệm người dùng mượt mà.",
+            "tags": [
+                "Next.js",
+                "ReactJS",
+                "Node.js",
+                "Tailwind CSS"
+            ],
+            "icon": "Coins",
+            "image": "projects/defigen.svg",
+            "iconColor": "#22c55e",
+            "bgColor": "rgba(34, 197, 94, 0.1)"
+        },
+        {
+            "id": 5,
+            "title": "Real Vest",
+            "subtitle": "Bất Động Sản Hồ Chí Minh",
+            "role": "Lập Trình Viên",
+            "period": "2021 - 2022",
+            "url": "https://realvest-vn.com/",
+            "description": "Công ty cho thuê bất động sản tại TP.HCM với phí môi giới miễn phí. Hỗ trợ viên tiếng Nhật từ xem nhà đến hỗ trợ sau khi chuyển vào. Phát triển tính năng danh sách bất động sản và chức năng tìm kiếm.",
+            "tags": [
+                "Laravel",
+                "HTML",
+                "CSS",
+                "Blade"
+            ],
+            "icon": "Building2",
+            "image": "projects/real_vest.png",
+            "iconColor": "#ec4899",
+            "bgColor": "rgba(236, 72, 153, 0.1)"
+        }
+    ],
+    "experience": [
+        {
+            "year": "10/2018 - HIỆN TẠI",
+            "role": "Trưởng Nhóm / Lập Trình Viên Cao Cấp",
+            "company": "Allied Architects (ATC)",
+            "location": "Tokyo, Nhật Bản (Từ xa)",
+            "description": "Làm việc trên các tính năng liên quan đến mạng xã hội tổng hợp đánh giá và phản hồi của người dùng, sau đó tóm tắt và hiển thị thông tin chi tiết trên các trang đích của khách hàng. Ứng dụng công nghệ AI để tạo tóm tắt, cung cấp phân tích xu hướng và đề xuất sản phẩm. Tham gia nhiều dự án bao gồm phát triển hệ thống mới và bảo trì ệ thống.",
+            "highlights": [
+                {
+                    "icon": "🎯",
+                    "text": "Dẫn dắt đội ngũ phát triển 4-6 thành viên",
+                    "type": "leadership"
+                },
+                {
+                    "icon": "🏗️",
+                    "text": "Thiết kế kiến trúc mã nguồn & lựa chọn công nghệ",
+                    "type": "architecture"
+                },
+                {
+                    "icon": "🤖",
+                    "text": "Sử dụng công cụ AI (Cursor, Copilot) để phát triển",
+                    "type": "ai"
+                },
+                {
+                    "icon": "⚡",
+                    "text": "Tối ưu hóa hiệu suất cơ sở dữ liệu & giảm thời gian phản hồi",
+                    "type": "performance"
+                }
+            ],
+            "responsibilities": [
+                "Thiết kế cấu trúc mã nguồn tổng thể và lựa chọn công nghệ phù hợp cho độ phát triển",
+                "Sử dụng các công cụ AI (Cursor, Copilot) để hỗ trợ phát triển và điều tra lỗi",
+                "Dẫn dắt đội ngũ phát triển 4-6 thành viên, chịu trách nhiệm phân công nhiệm vụ, theo dõi tiến độ và review code",
+                "Viết tài liệu thiết kế kỹ thuật, bao gồm đặc tả API và thiết kế cơ sở dữ liệu, tuân thủ quy trình phát triển có cấu trúc",
+                "Cải thiện hiệu suất hệ thống bằng cách tối ưu hóa truy vấn cơ sở dữ liệu, giảm thời gian phản hồi và tăng tính ổn định",
+                "Giải quyết các vấn đề liên quan đến truy cập đồng thời và tính nhất quán dữ liệu trong quá trình vận hành",
+                "Hướng dẫn các lập trình viên trẻ, cung cấp hỗ trợ kỹ thuật và định hướng học tập và phát triển nghề nghiệp"
+            ],
+            "projects": [
+                {
+                    "name": "Monipla",
+                    "desc": "Hệ thống quản lý chiến dịch tiếp thị quy mô lớn"
+                },
+                {
+                    "name": "Letro & Letro Connect",
+                    "desc": "Nền tảng tiếp thị UGC và phân tích dữ liệu mạng xã hội"
+                },
+                {
+                    "name": "Instagram Crawler",
+                    "desc": "Hệ thống thu thập dữ liệu Instagram"
+                },
+                {
+                    "name": "Kaname (Hệ Thống Tóm Tắt AI)",
+                    "desc": "Hệ thống tóm tắt thông minh hỗ trợ bởi AI"
+                }
+            ],
+            "technologies": [
+                "Laravel",
+                "ReactJS",
+                "VueJS",
+                "Python",
+                "Golang",
+                "MySQL",
+                "AWS Lambda",
+                "AWS",
+                "Docker",
+                "Cursor",
+                "GitHub Copilot"
+            ]
+        },
+        {
+            "year": "03/2015 - 09/2018",
+            "role": "Lập Trình Viên Cao Cấp / Trưởng Nhóm",
+            "company": "Delivery Viet Nam",
+            "location": "TP. Hồ Chí Minh, Việt Nam",
+            "description": "Phát triển hệ thống quản lý kho để quản lý hoạt động kho và theo dõi thống kê xuất nhập sản phẩm theo thời gian (ngày, tháng, năm). Bao gồm các tính năng dự báo bán hàng để giúp doanh nghiệp kiểm soát mức tồn kho và ngăn chặn tình trạng dư thừa hàng hóa. Phát triển nền tảng hệ thống giáo dục.",
+            "highlights": [
+                {
+                    "icon": "📦",
+                    "text": "Hệ thống quản lý kho quy mô doanh nghiệp",
+                    "type": "system"
+                },
+                {
+                    "icon": "📚",
+                    "text": "Nền tảng giáo dục trực tuyến",
+                    "type": "platform"
+                },
+                {
+                    "icon": "👥",
+                    "text": "Trưởng nhóm các dự án lớn",
+                    "type": "leadership"
+                },
+                {
+                    "icon": "🔄",
+                    "text": "Hiện đại hóa hệ thống cũ",
+                    "type": "integration"
+                }
+            ],
+            "responsibilities": [
+                "Tiếp quản các dự án hiện có, phân tích nghiệp vụ và mã nguồn cũ, tiếp tục phát triển tính năng mới",
+                "Thu thập yêu cầu nghiệp vụ từ các bên liên quan Nhật Bản, thực hiện phân tích và thiết kế hệ thống, phân công nhiệm vụ cho thành viên",
+                "Triển khai RESTful APIs và tích hợp dịch vụ bên thứ ba",
+                "Phát triển nhiều tính năng cốt lõi và quan trọng trong hệ thống để đảm bảo sự ổn định và liên tục kinh doanh",
+                "Quản lý theo dõi kho với thống kê hàng ngày, hàng tháng và hàng năm",
+                "Xây dựng chức năng dự báo bán hàng để ngăn chặn tình trạng dư thừa hàng tồn kho"
+            ],
+            "projects": [
+                {
+                    "name": "YMZ (Hệ Thống Quản Lý Kho)",
+                    "desc": "Hệ thống quản lý kho với theo dõi sản phẩm và dự báo bán hàng"
+                },
+                {
+                    "name": "JNA (Hệ Thống Giáo Dục)",
+                    "desc": "Nền tảng giáo dục trực tuyến"
+                }
+            ],
+            "technologies": [
+                "Java Spring",
+                "Java Core",
+                "C#",
+                "HTML",
+                "JavaScript",
+                "SCSS",
+                "Bootstrap",
+                "Oracle SQL",
+                "RESTful API"
+            ]
+        },
+        {
+            "year": "11/2012 - 03/2015",
+            "role": "Lập Trình Viên",
+            "company": "Long Van Solution",
+            "location": "TP. Hồ Chí Minh, Việt Nam",
+            "description": "Phát triển hệ thống ERP bao gồm quản lý kho, xử lý đơn hàng, quản lý khách hàng, logistics, kế toán, nhân sự, thống kê và báo cáo hàng tháng. Hệ thống giúp doanh nghiệp quản lý hoạt động CMS một cách đơn giản và hiệu quả.",
+            "highlights": [
+                {
+                    "icon": "💼",
+                    "text": "Phát triển hệ thống ERP toàn diện",
+                    "type": "system"
+                },
+                {
+                    "icon": "📈",
+                    "text": "Xây dựng nền tảng kỹ thuật vững chắc",
+                    "type": "foundation"
+                },
+                {
+                    "icon": "🗄️",
+                    "text": "Thiết kế & hợp nhất cơ sở dữ liệu",
+                    "type": "database"
+                }
+            ],
+            "responsibilities": [
+                "Tham gia thiết kế cơ sở dữ liệu và hợp nhất các yêu cầu nghiệp vụ tổng thể",
+                "Triển khai nhiều màn hình cốt lõi và chức năng quan trọng",
+                "Nghiên cứu các giải pháp kỹ thuật và hỗ trợ thành viên trong nhóm trong quá trình phát triển",
+                "Làm việc trên nhiều phân hệ ERP bao gồm kho, xử lý đơn hàng, quản lý khách hàng, logistics, kế toán và nhân sự"
+            ],
+            "projects": [
+                {
+                    "name": "Hệ Thống ERP",
+                    "desc": "Hệ thống hoạch định nguồn lực doanh nghiệp toàn diện bao gồm tất cả các hoạt động kinh doanh"
+                }
+            ],
+            "technologies": [
+                "Java Spring",
+                "JavaScript",
+                "CSS",
+                "Bootstrap",
+                "Oracle Database"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Cử Nhân Khoa Học",
+            "major": "Công Nghệ Thông Tin",
+            "university": "Đại học Khoa học Tự nhiên TP.HCM",
+            "location": "TP. Hồ Chí Minh, Việt Nam",
+            "period": "Tháng 09/2008 - Tháng 10/2014",
+            "icon": "🎓",
+            "highlights": [
+                {
+                    "text": "Công Nghệ Thông Tin",
+                    "icon": "💻"
+                },
+                {
+                    "text": "Kỹ Thuật Phần Mềm",
+                    "icon": "⚙️"
+                },
+                {
+                    "text": "Hệ Thống Cơ Sở Dữ Liệu",
+                    "icon": "🗄️"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+server {
+    listen      {{ var "NGINX_SERVER_PORT" | default "80" }};
+    server_name {{ var "NGINX_SERVER_NAME" | default "localhost" }};
+    root        {{ var "NGINX_ROOT" | default "/app" }};
+    charset     utf-8;
+
+    {{ if var "NGINX_FORCE_REDIRECT_HTTPS" }}
+    if ($http_x_forwarded_proto = "http") {
+        return 301 https://$host$request_uri;
+    }
+    {{ end }}
+
+    {{ if var "NGINX_HTTPS_BY_X_FORWARDED_PROTO" }}
+    set $my_ssl_flag "off";
+    if ($http_x_forwarded_proto = "https") {
+        set $my_ssl_flag "on";
+    }
+    {{ end }}
+
+    {{ if var "NGINX_LOG_TO_FILE" }}
+    access_log /var/log/nginx/{{ var "NGINX_SERVER_NAME" | default "localhost" }}_access.log json;
+    error_log  /var/log/nginx/{{ var "NGINX_SERVER_NAME" | default "localhost" }}_error.log;
+    {{ else }}
+    access_log /dev/stdout json;
+    error_log  /dev/stderr;
+    {{ end }}
+
+    {{ if var "NGINX_BASIC_AUTH_FILE" }}
+    auth_basic "Restricted";
+    auth_basic_user_file {{ var "NGINX_BASIC_AUTH_FILE" }};
+    {{ end }}
+
+    {{ if var "NGINX_HEALTHCKECK_PATH" }}
+    location = {{ var "NGINX_HEALTHCKECK_PATH" }} {
+        empty_gif;
+        break;
+    }
+    {{ end }}
+
+    location / {
+        index index.php index.html index.htm;
+
+        {{ if var "NGINX_CORS_ACCEPT" }}
+        add_header Access-Control-Allow-Origin *;
+        add_header Access-Control-Allow-Methods "POST, GET, OPTIONS";
+        add_header Access-Control-Allow-Headers "Origin, Authorization, Accept";
+        add_header Access-Control-Allow-Credentials true;
+        {{ end}}
+
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location ~ \.php$ {
+        fastcgi_split_path_info ^(.+\.php)(/.+)$;
+        {{ if var "NGINX_FASTCGI_USE_SOCKET" }}
+        fastcgi_pass            unix:{{ var "NGINX_FASTCGI_SOCKET_PATH" | default "/var/run/php-fpm/php-fpm.sock" }};
+        {{ else }}
+        fastcgi_pass            {{ var "NGINX_FASTCGI_PASS" | default "localhost" }}:9000;
+        {{ end }}
+        fastcgi_index           index.php;
+        fastcgi_read_timeout    {{ var "NGINX_FASTCGI_READ_TIMEOUT" | default `600s` }};
+
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_param PATH_INFO       $fastcgi_path_info;
+        fastcgi_param PATH_TRANSLATED $document_root$fastcgi_path_info;
+        {{ if var "NGINX_HTTPS_BY_X_FORWARDED_PROTO" }}
+        fastcgi_param HTTPS           $my_ssl_flag;
+        {{ end }}
+    }
+}

@@ -1,0 +1,11 @@
+services:
+
+  # learn-php-fpm
+  learn-php-fpm_8.5-fpm-alpine:
+    image: docker/learn-php-fpm:8.5-alpine
+    build: ./docker/php-fpm/8.5-fpm-alpine
+
+  # nginx
+  nginx:
+    image: docker/learn-nginx:1.29.4-alpine
+    build: ./docker/nginx

@@ -1,0 +1,4 @@
+/* Resets for App.css to defer to index.css */
+.App {
+    width: 100%;
+}
