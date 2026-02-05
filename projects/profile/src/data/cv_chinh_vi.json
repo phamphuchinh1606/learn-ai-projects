@@ -66,8 +66,8 @@
             "level": "Expert"
         },
         {
-            "title": "Tài Liệu Kỹ Thuật",
-            "description": "Tạo tài liệu kỹ thuật toàn diện, thiết kế API và cơ sở dữ liệu",
+            "title": "Khả năng làm việc nhóm",
+            "description": "Giao tiếp hiệu quả, đảm bảo sự phối hợp nhịp nhàng giữa các bộ phận (Product, QA, Business).",
             "icon": "📝",
             "color": "#ec4899",
             "level": "Advanced"

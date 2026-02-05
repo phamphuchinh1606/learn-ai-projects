@@ -30,7 +30,7 @@
             {
                 "icon": "Sparkles",
                 "title": "AI Integration",
-                "subtitle": "Đang nỗ lực học hỏi, nghiên cứu",
+                "subtitle": "Currently making efforts in studying and research.",
                 "color": "#22c55e",
                 "bgColor": "rgba(34, 197, 94, 0.1)"
             }
@@ -49,7 +49,7 @@
             "description": "Designed scalable architectures for enterprise applications, ensuring maintainability and performance",
             "icon": "🏗️",
             "color": "#a855f7",
-            "level": "Expert"
+            "level": "Advanced"
         },
         {
             "title": "AI Integration & Automation",
@@ -63,11 +63,11 @@
             "description": "Optimized database queries and system architecture to reduce response time and increase stability",
             "icon": "⚡",
             "color": "#f59e0b",
-            "level": "Expert"
+            "level": "Advanced"
         },
         {
-            "title": "Technical Documentation",
-            "description": "Created comprehensive API specifications, database designs, and system documentation",
+            "title": "Teamwork",
+            "description": "Excellent communication skills, facilitating seamless workflow between cross-functional teams (Product, QA, Business).",
             "icon": "📝",
             "color": "#ec4899",
             "level": "Advanced"

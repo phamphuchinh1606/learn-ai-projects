@@ -1,5 +1,5 @@
 import { motion, Variants } from 'framer-motion';
-import { Zap, ArrowRight, Code2, Server, Database, Users, Sparkles, LucideIcon } from 'lucide-react';
+import { Zap, ArrowRight, Code2, Server, Database, Users, Sparkles, Download, LucideIcon } from 'lucide-react';
 import { ProfessionalSummary as SummaryType } from '../../types/cv';
 
 // Map icon strings to components map if needed
@@ -32,7 +32,22 @@ const ProfessionalSummary: React.FC<ProfessionalSummaryProps> = ({ summary, cont
                     <motion.p variants={itemVariants} className="hero-desc">
                         {summary.description}
                     </motion.p>
-                    <motion.div variants={itemVariants} style={{ display: 'flex', gap: '16px' }}>
+                    <motion.div variants={itemVariants} style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
+                        <a
+                            href="/data/Pham_Phu_Chinh_CV.pdf"
+                            download="Pham_Phu_Chinh_CV.pdf"
+                            className="btn-primary"
+                            style={{
+                                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                                position: 'relative',
+                                overflow: 'hidden',
+                                boxShadow: '0 8px 32px rgba(102, 126, 234, 0.4)',
+                                border: 'none'
+                            }}
+                        >
+                            <Download size={20} />
+                            Download CV
+                        </a>
                         <a href="#projects" className="btn-primary">
                             View Projects <ArrowRight size={20} />
                         </a>
