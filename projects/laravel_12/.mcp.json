@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "docker",
+            "args": [
+                "compose",
+                "exec",
+                "-T",
+                "php",
+                "php",
+                "artisan",
+                "boost:mcp"
+            ],
+            "cwd": "/home/phamchinh/Documents/Learn/leanr_docker_dev/projects/laravel_12"
+        }
+    }
+}

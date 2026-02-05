@@ -1,0 +1,54 @@
+# Ignore Git repository
+.git
+.gitignore
+.gitattributes
+
+# Ignore Laravel artifacts
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs
+/storage/framework
+
+# Ignore environment files
+.env
+.env.backup
+.env.production
+
+# Ignore IDE files
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore test and build artifacts
+/coverage
+/.phpunit.result.cache
+/build
+
+# Ignore documentation
+README.md
+DOCKER_SETUP.md
+*.md
+
+# Ignore temporary files
+/tmp
+*.tmp
+*.log
+
+# Ignore CI/CD files
+.github
+.gitlab-ci.yml
+.travis.yml
+
+# Keep Docker files
+!docker/
+!docker-compose.yml
+!Dockerfile

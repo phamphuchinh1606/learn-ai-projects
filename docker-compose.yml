@@ -1,0 +1,35 @@
+services:
+
+  # learn-php-fpm
+  learn-php-fpm_8.5-fpm-alpine:
+    image: docker/learn-php-fpm:8.5-alpine
+    build: ./docker/php-fpm/8.5-fpm-alpine
+
+  # nginx
+  learn-nginx:
+    image: docker/learn-nginx:1.29.4-alpine
+    build: ./docker/nginx
+
+  # mysql
+  learn-mysql:
+    image: docker/learn-mysql:8.4
+    build: ./docker/mysql/mysql-8.4
+
+  # docker-proxy-nginx
+  learn-proxy-nginx:
+    build:
+      context: .
+      dockerfile: ./docker/proxy/nginx/Dockerfile
+    container_name: docker-proxy-nginx
+    env_file:
+      - ./env/common
+      - ./env/docker-proxy-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    networks:
+      - learn-docker-dev
+
+networks:
+  learn-docker-dev:
+    external: true
